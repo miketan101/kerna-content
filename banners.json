@@ -29,7 +29,7 @@
       "buttonText": "Shop now",
       "link": "kerna://shop",
       "active": true
-    }
+    },
     {
     "id": "donate-1",
     "label": "SUPPORT",
