@@ -30,5 +30,15 @@
       "link": "kerna://shop",
       "active": true
     }
+    {
+    "id": "donate-1",
+    "label": "SUPPORT",
+    "title": "Kerna is Free",
+    "subtitle": "Help keep it growing via GCash",
+    "imageUrl": "https://raw.githubusercontent.com/miketan101/kerna-content/main/banner_donate.png",
+    "buttonText": "Donate",
+    "link": "kerna://more",
+    "active": true
+  }
   ]
 }
