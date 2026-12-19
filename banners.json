@@ -5,7 +5,7 @@
       "label": "PROMO",
       "title": "WiFi5-Soft License",
       "subtitle": "Save up to 50% on 11 pcs",
-      "imageUrl": "https://raw.githubusercontent.com/YOUR-USERNAME/kerna-content/main/banner_license.png",
+      "imageUrl": "https://raw.githubusercontent.com/miketan101/kerna-content/main/banner_license.png",
       "buttonText": "Shop now",
       "link": "kerna://shop",
       "active": true
@@ -15,7 +15,7 @@
       "label": "PROMO",
       "title": "Portal Themes",
       "subtitle": "SSG, Yuden, Premium from ₱100",
-      "imageUrl": "https://raw.githubusercontent.com/YOUR-USERNAME/kerna-content/main/banner_themes.png",
+      "imageUrl": "https://raw.githubusercontent.com/miketan101/kerna-content/main/banner_themes.png",
       "buttonText": "Shop now",
       "link": "kerna://shop",
       "active": true
@@ -25,7 +25,7 @@
       "label": "PROMO",
       "title": "11 Sub Licenses",
       "subtitle": "Only ₱100 each, ₱1,100 total",
-      "imageUrl": "https://raw.githubusercontent.com/YOUR-USERNAME/kerna-content/main/banner_bulk.png",
+      "imageUrl": "https://raw.githubusercontent.com/miketan101/kerna-content/main/banner_bulk.png",
       "buttonText": "Shop now",
       "link": "kerna://shop",
       "active": true
