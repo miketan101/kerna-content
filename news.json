@@ -1,13 +1,28 @@
 {
   "posts": [
     {
+      "id": "esp-flasher-soon",
+      "date": "2026-12-20",
+      "tag": "UPDATE",
+      "title": "Coming soon: free ESP flasher",
+      "body": "Kerna will soon flash NodeMCU boards with ESP32 and ESP8266 modules, right from your phone. It's made for sub vendo setups, so you won't need a laptop to flash the firmware. Free, like the rest of Kerna. Join our Facebook group to know first when it launches.",
+      "image": "https://raw.githubusercontent.com/miketan101/kerna-content/main/news_esp.png",
+      "button": {
+        "label": "Join our Facebook group",
+        "link": "https://www.facebook.com/share/g/154XX1f3WW8/"
+      }
+    },
+    {
       "id": "kerna-launch",
       "date": "2026-12-20",
       "tag": "UPDATE",
       "title": "Kerna is here: free PisoWiFi flasher",
       "body": "Flash your PisoWiFi OS image to a microSD card straight from your Android phone. All you need is an OTG card reader. Kerna checks every byte after writing, and if the cable comes loose, you can Resume instead of starting over. Free to use.",
       "image": "https://raw.githubusercontent.com/miketan101/kerna-content/main/news_launch.png",
-      "button": { "label": "Start flashing", "link": "kerna://flash" }
+      "button": {
+        "label": "Start flashing",
+        "link": "kerna://flash"
+      }
     },
     {
       "id": "supported-formats",
