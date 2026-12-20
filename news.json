@@ -1,8 +1,16 @@
 {
   "posts": [
     {
+      "id": "supported-formats",
+      "date": "2026-12-20",
+      "tag": "TIP",
+      "title": "3 image file types supported",
+      "body": "Kerna accepts .img.gz, .tar.gz (or .tgz) and .zip image files. No need to extract them first: pick the file as you downloaded it. If a .sha256sum file comes with it, Kerna checks it too. Always download OS images from the official source.",
+      "image": "https://raw.githubusercontent.com/miketan101/kerna-content/main/news_formats.png"
+    },
+    {
       "id": "esp-flasher-soon",
-     "date": "2026-12-20",
+      "date": "2026-12-19",
       "tag": "UPDATE",
       "title": "Coming soon: free ESP flasher",
       "body": "Kerna will soon flash NodeMCU boards with ESP32 and ESP8266 modules, right from your phone. It's made for sub vendo setups, so you won't need a laptop to flash the firmware. Free, like the rest of Kerna. Join our Facebook group to know first when it launches.",
@@ -14,7 +22,7 @@
     },
     {
       "id": "kerna-launch",
-      "date": "2026-12-20",
+      "date": "2026-12-18",
       "tag": "UPDATE",
       "title": "Kerna is here: free PisoWiFi flasher",
       "body": "Flash your PisoWiFi OS image to a microSD card straight from your Android phone. All you need is an OTG card reader. Kerna checks every byte after writing, and if the cable comes loose, you can Resume instead of starting over. Free to use.",
@@ -23,14 +31,6 @@
         "label": "Start flashing",
         "link": "kerna://flash"
       }
-    },
-    {
-      "id": "supported-formats",
-      "date": "2026-12-20",
-      "tag": "TIP",
-      "title": "3 image file types supported",
-      "body": "Kerna accepts .img.gz, .tar.gz (or .tgz) and .zip image files. No need to extract them first: pick the file as you downloaded it. If a .sha256sum file comes with it, Kerna checks it too. Always download OS images from the official source.",
-      "image": "https://raw.githubusercontent.com/miketan101/kerna-content/main/news_formats.png"
     }
   ]
 }
