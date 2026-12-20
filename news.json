@@ -1,0 +1,21 @@
+{
+  "posts": [
+    {
+      "id": "kerna-launch",
+      "date": "2026-12-20",
+      "tag": "UPDATE",
+      "title": "Kerna is here: free PisoWiFi flasher",
+      "body": "Flash your PisoWiFi OS image to a microSD card straight from your Android phone. All you need is an OTG card reader. Kerna checks every byte after writing, and if the cable comes loose, you can Resume instead of starting over. Free to use.",
+      "image": "https://raw.githubusercontent.com/miketan101/kerna-content/main/news_launch.png",
+      "button": { "label": "Start flashing", "link": "kerna://flash" }
+    },
+    {
+      "id": "supported-formats",
+      "date": "2026-12-20",
+      "tag": "TIP",
+      "title": "3 image file types supported",
+      "body": "Kerna accepts .img.gz, .tar.gz (or .tgz) and .zip image files. No need to extract them first: pick the file as you downloaded it. If a .sha256sum file comes with it, Kerna checks it too. Always download OS images from the official source.",
+      "image": "https://raw.githubusercontent.com/miketan101/kerna-content/main/news_formats.png"
+    }
+  ]
+}
