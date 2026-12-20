@@ -2,7 +2,7 @@
   "posts": [
     {
       "id": "esp-flasher-soon",
-     
+     "date": "2026-12-20",
       "tag": "UPDATE",
       "title": "Coming soon: free ESP flasher",
       "body": "Kerna will soon flash NodeMCU boards with ESP32 and ESP8266 modules, right from your phone. It's made for sub vendo setups, so you won't need a laptop to flash the firmware. Free, like the rest of Kerna. Join our Facebook group to know first when it launches.",
